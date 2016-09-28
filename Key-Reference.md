@@ -6,6 +6,8 @@ list of keyboard buttons and their keycodex references. divided into different s
 
 ## Essential keys
 
+Essential keys, frequently used keys(e.g Enter,ctrl,space etc.)
+
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
 | Enter              | `key.enter`        |
@@ -22,6 +24,8 @@ list of keyboard buttons and their keycodex references. divided into different s
 | Menu Key           | `k.select` or `k.menu`|
 
 ## Secondary keys
+
+Secondary keys (e.g Enter,ctrl,space etc.)
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
