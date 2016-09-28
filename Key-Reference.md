@@ -1,6 +1,6 @@
 list of keyboard buttons and their keycodex references. divided into different sections based on the types of keys. use **Quick access** or **Ctrl + F** to browse content.
 
-**Quick access**
+### Quick access
 * [Essential keys](#essential-keys)
 
 ## Essential keys
