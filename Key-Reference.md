@@ -4,3 +4,7 @@ Quick access
 * [Essential keys](#essential-keys)
 
 ## Essential keys
+
+| Key Name           | KeyCodeX           |
+| ------------------ | ------------------ |
+| Enter              | `key.enter`        |
