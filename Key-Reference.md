@@ -2,6 +2,7 @@ list of keyboard buttons and their keycodex references. divided into different s
 
 ### Quick access
 * [Essential keys](#essential-keys)
+* [Secondary keys](#Secondary-keys)
 
 ## Essential keys
 
@@ -19,3 +20,16 @@ list of keyboard buttons and their keycodex references. divided into different s
 | Windows Key Left   | `key.winkey` or `key.winkeyleft` |
 | Windows Key Right  | `key.winkeyright`  |
 | Menu Key           | `k.select` or `k.menu`|
+
+## Secondary keys
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| Pause Break        | `key.pausebreak`   |
+| Page Up            | `key.pageup`       |
+| Page Down          | `key.pagedown`     |
+| End                | `key.end`          |
+| Home               | `key.home`         |
+| Insert             | `key.insert`       |
+| Delete             | `key.delete`       |
+| Scroll Lock        | `key.scrolllock`   |
