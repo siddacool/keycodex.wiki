@@ -7,6 +7,7 @@ list of keyboard buttons and their keycodex references. divided into different s
 * [Alphabets](#alphabets)
   * [Gaming keys](#gaming-keys)
 * [Digits](#digits)
+* [Signs and symbols](#signs-and-symbols)
 
 ## Essential keys
 
@@ -101,7 +102,7 @@ Alphabetical keys used for gaming (W,S,A,D)
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
 | W                  | `key.gaming.up`    |
-| S                  | `key.gaming.down   |
+| S                  | `key.gaming.down`  |
 | A                  | `key.gaming.left`  |
 | D                  | `key.gaming.right` |
 
@@ -121,3 +122,21 @@ Numeric character keys (0 - 9) that can be accessed with KeyCodeX by inputting *
 | 7                  | `key.seven`        |
 | 8                  | `key.eight`        |
 | 9                  | `key.nine`         |
+
+## Signs and symbols
+
+signs and symbols not represented by numeric keys (e.g ~, ", + etc.)
+
+| Key Name           | KeyCodeX variable                                |
+| ------------------ | ------------------------------------------------ |
+|  ~                 | `key.grave`                                      |
+| -                  | `key.hyphen` `key.dash` `key.underscore`         |
+| =                  | `key.equal` `key.plus`                           |
+| [                  | `key.bracketopen` `key.bracket.open`             |
+| ]                  | `key.bracketclose` `key.bracket.close`           |
+| \                  | `key.backslash` `key.slash.back`                 |
+| ;                  | `key.semicolon`                                  |
+| '                  | `key.quote`                                      |
+| ,                  | `key.comma`                                      |
+| .                  | `key.period` `key.dot` `key.stop` `key.fullstop` |
+| /                  | `key.forwardslash` `key.slash.forward`           |
