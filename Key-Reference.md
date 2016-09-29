@@ -6,7 +6,7 @@ list of keyboard buttons and their keycodex references. divided into different s
 * [Function keys](#Function-keys)
 * [Alphabets](#Alphabets)
   * [Gaming keys](#Gaming-keys)
-* [Digits](#Digits)
+* [Digits](https://github.com/siddacool/keycodex/wiki/Key-Reference#digits)
 
 ## Essential keys
 
