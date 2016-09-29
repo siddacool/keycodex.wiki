@@ -5,11 +5,12 @@ list of keyboard buttons and their keycodex references. divided into different s
 * [Secondary keys](#Secondary-keys)
 * [Function keys](#Function-keys)
 * [Alphabets](#Alphabets)
+  * [Gaming keys](#Gaming-keys)
 * [Digits](#Digits)
 
 ## Essential keys
 
-frequently used keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
+frequently used keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name>`** 
 
 | Key Name           | KeyCodeX variable                |
 | ------------------ | -------------------------------- |
@@ -28,7 +29,7 @@ frequently used keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCo
 
 ## Secondary keys
 
-Secondary keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
+Secondary keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name>`** 
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
@@ -43,7 +44,7 @@ Secondary keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by
 
 ## Function keys
 
-Function keys (F1 - F12) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
+Function keys (F1 - F12) that can be accessed with KeyCodeX by inputting **`key.<key name>`** 
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
@@ -62,7 +63,7 @@ Function keys (F1 - F12) that can be accessed with KeyCodeX by inputting **`key.
 
 ## Alphabets
 
-Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputting **`key.char.<alphabet in lowercase>`** 
+Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputting **`key.char.<alphabet>`** 
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
@@ -93,52 +94,30 @@ Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputt
 | Y                  | `key.char.y`       |
 | Z                  | `key.char.z`       |
 
-## Alphabets
+### Gaming keys
 
-Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputting **`key.char.<alphabet in lowercase>`** 
+Alphabetical keys used for gaming (W,S,A,D)
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
-| A                  | `key.char.a`       |
-| B                  | `key.char.b`       |
-| C                  | `key.char.c`       |
-| D                  | `key.char.d`       |
-| E                  | `key.char.e`       |
-| F                  | `key.char.f`       |
-| G                  | `key.char.g`       |
-| H                  | `key.char.h`       |
-| I                  | `key.char.i`       |
-| J                  | `key.char.j`       |
-| K                  | `key.char.k`       |
-| L                  | `key.char.l`       |
-| M                  | `key.char.m`       |
-| N                  | `key.char.n`       |
-| O                  | `key.char.o`       |
-| P                  | `key.char.p`       |
-| Q                  | `key.char.q`       |
-| R                  | `key.char.r`       |
-| S                  | `key.char.s`       |
-| T                  | `key.char.t`       |
-| U                  | `key.char.u`       |
-| V                  | `key.char.v`       |
-| W                  | `key.char.w`       |
-| X                  | `key.char.x`       |
-| Y                  | `key.char.y`       |
-| Z                  | `key.char.z`       |
+| W                  | `key.gaming.up`    |
+| S                  | `key.gaming.down   |
+| A                  | `key.gaming.left`  |
+| D                  | `key.gaming.right` |
 
 ## Digits
 
-Numeric character keys (0 - 9) that can be accessed with KeyCodeX by inputting **`key.char.<spelling on number in lowercase>`** 
+Numeric character keys (0 - 9) that can be accessed with KeyCodeX by inputting **`key.<spelling of number>`** 
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
-| 0                  | `key.char.zero`    |
-| 1                  | `key.char.one`     |
-| 2                  | `key.char.two`     |
-| 3                  | `key.char.three`   |
-| 4                  | `key.char.four`    |
-| 5                  | `key.char.five`    |
-| 6                  | `key.char.six`     |
-| 7                  | `key.char.seven`   |
-| 8                  | `key.char.eight`   |
-| 9                  | `key.char.nine`    |
+| 0                  | `key.zero`         |
+| 1                  | `key.one`          |
+| 2                  | `key.two`          |
+| 3                  | `key.three`        |
+| 4                  | `key.four`         |
+| 5                  | `key.five`         |
+| 6                  | `key.six`          |
+| 7                  | `key.seven`        |
+| 8                  | `key.eight`        |
+| 9                  | `key.nine`         |
