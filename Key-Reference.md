@@ -8,6 +8,7 @@ list of keyboard buttons and their keycodex references. divided into different s
   * [Gaming keys](#gaming-keys)
 * [Digits](#digits)
 * [Signs and symbols](#signs-and-symbols)
+* [Arrow Keys](#arrow-keys)
 
 ## Essential keys
 
@@ -140,3 +141,15 @@ signs and symbols not represented by numeric keys (e.g ~, ", + etc.)
 | ,                  | `key.comma`                                      |
 | .                  | `key.period` `key.dot` `key.stop` `key.fullstop` |
 | /                  | `key.forwardslash` `key.slash.forward`           |
+
+
+## Arrow keys
+
+basic Arrow keys that can be accessed with KeyCodeX by inputting **`key.arrow.<direction>`**
+
+| Key Name           | KeyCodeX variable         |
+| ------------------ | ------------------------- |
+| Up Arrow           | `key.arrow.up`            |
+| Down Arrow         | `key.arrow.down`          |
+| Left Arrow         | `key.arrow.left`          |                        
+| Right Arrow        | `key.arrow.right`         |   
