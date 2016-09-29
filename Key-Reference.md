@@ -2,11 +2,11 @@ list of keyboard buttons and their keycodex references. divided into different s
 
 ### Quick access
 * [Essential keys](#essential-keys)
-* [Secondary keys](#Secondary-keys)
-* [Function keys](#Function-keys)
-* [Alphabets](#Alphabets)
-  * [Gaming keys](#Gaming-keys)
-* [Digits](https://github.com/siddacool/keycodex/wiki/Key-Reference#digits)
+* [Secondary keys](#secondary-keys)
+* [Function keys](#function-keys)
+* [Alphabets](#alphabets)
+  * [Gaming keys](#gaming-keys)
+* [Digits](#digits)
 
 ## Essential keys
 
