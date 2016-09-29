@@ -4,7 +4,7 @@ it basically provides user with **simple nomenclature based on keys names** so t
 
 
 
-***
+---
 
 #### Reference URLs
 * https://css-tricks.com/snippets/javascript/javascript-keycodes/
