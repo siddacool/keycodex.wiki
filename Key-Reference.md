@@ -9,6 +9,7 @@ list of keyboard buttons and their keycodex references. divided into different s
 * [Digits](#digits)
 * [Signs and symbols](#signs-and-symbols)
 * [Arrow Keys](#arrow-keys)
+* [Numpad Keys](#numpad-keys)
 
 ## Essential keys
 
@@ -145,7 +146,7 @@ signs and symbols not represented by numeric keys (e.g ~, ", + etc.)
 
 ## Arrow keys
 
-basic Arrow keys that can be accessed with KeyCodeX by inputting **`key.arrow.<direction>`**
+Basic Arrow keys that can be accessed with KeyCodeX by inputting **`key.arrow.<direction>`**
 
 | Key Name           | KeyCodeX variable         |
 | ------------------ | ------------------------- |
@@ -153,3 +154,27 @@ basic Arrow keys that can be accessed with KeyCodeX by inputting **`key.arrow.<d
 | Down Arrow         | `key.arrow.down`          |
 | Left Arrow         | `key.arrow.left`          |                        
 | Right Arrow        | `key.arrow.right`         |   
+
+
+## Numpad Keys
+
+Numpad keys including **Num Lock**
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| Num Lock           | `key.numlock`      |
+| Numpad 0           | `key.numpad.zero`  |
+| Numpad 1           | `key.numpad.one`   |
+| Numpad 2           | `key.numpad.two`   |
+| Numpad 3           | `key.numpad.three` |
+| Numpad 4           | `key.numpad.four`  |
+| Numpad 5           | `key.numpad.five`  |
+| Numpad 6           | `key.numpad.six`   |
+| Numpad 7           | `key.numpad.seven` |
+| Numpad 8           | `key.numpad.eight` |
+| Numpad 9           | `key.numpad.nine`  |
+| Numpad .           | `key.numpad.decimal` `key.numpad.period`  `key.numpad.dot`  `key.numpad.stop`  `key.numpad.fullstop` |
+| Numpad +           | `key.numpad.add`  `key.numpad.plus`        |
+| Numpad -           | `key.numpad.subtract` `key.numpad.minus`   |
+| Numpad *           | `key.numpad.multiply` `key.numpad.star`    |
+| Numpad /           | `key.numpad.divide`                        |
