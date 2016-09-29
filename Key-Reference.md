@@ -3,29 +3,32 @@ list of keyboard buttons and their keycodex references. divided into different s
 ### Quick access
 * [Essential keys](#essential-keys)
 * [Secondary keys](#Secondary-keys)
+* [Function keys](#Function-keys)
+* [Alphabets](#Alphabets)
+* [Digits](#Digits)
 
 ## Essential keys
 
-Essential keys, frequently used keys(e.g Enter,ctrl,space etc.)
+frequently used keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
 
-| Key Name           | KeyCodeX variable  |
-| ------------------ | ------------------ |
-| Enter              | `key.enter`        |
-| Backspace          | `key.backspace`    |
-| Tab                | `key.tab`          |
-| Shift              | `key.shift`        |
-| Ctrl               | `key.ctrl`         |
-| Alt                | `key.alt`          |
-| Caps Lock          | `key.capslock`     |
-| Esc                | `key.esc`          |
-| Space              | `key.space`        |
+| Key Name           | KeyCodeX variable                |
+| ------------------ | -------------------------------- |
+| Enter              | `key.enter`                      |
+| Backspace          | `key.backspace`                  |
+| Tab                | `key.tab`                        |
+| Shift              | `key.shift`                      |
+| Ctrl               | `key.ctrl`                       |
+| Alt                | `key.alt`                        |
+| Caps Lock          | `key.capslock`                   |
+| Esc                | `key.esc`                        |
+| Space              | `key.space`                      |
 | Windows Key Left   | `key.winkey` or `key.winkeyleft` |
-| Windows Key Right  | `key.winkeyright`  |
-| Menu Key           | `k.select` or `k.menu`|
+| Windows Key Right  | `key.winkeyright`                |
+| Menu Key           | `k.select` or `k.menu`           |
 
 ## Secondary keys
 
-Secondary keys (e.g Enter,ctrl,space etc.)
+Secondary keys (e.g Enter,ctrl,space etc.) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
 
 | Key Name           | KeyCodeX variable  |
 | ------------------ | ------------------ |
@@ -37,3 +40,105 @@ Secondary keys (e.g Enter,ctrl,space etc.)
 | Insert             | `key.insert`       |
 | Delete             | `key.delete`       |
 | Scroll Lock        | `key.scrolllock`   |
+
+## Function keys
+
+Function keys (F1 - F12) that can be accessed with KeyCodeX by inputting **`key.<key name in lowercase>`** 
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| F1                 | `key.f1`           |
+| F2                 | `key.f2`           |
+| F3                 | `key.f3`           |
+| F4                 | `key.f4`           |
+| F5                 | `key.f5`           |
+| F6                 | `key.f6`           |
+| F7                 | `key.f7`           |
+| F8                 | `key.f8`           |
+| F9                 | `key.f9`           |
+| F10                | `key.f10`          |
+| F11                | `key.f11`          |
+| F12                | `key.f12`          |
+
+## Alphabets
+
+Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputting **`key.char.<alphabet in lowercase>`** 
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| A                  | `key.char.a`       |
+| B                  | `key.char.b`       |
+| C                  | `key.char.c`       |
+| D                  | `key.char.d`       |
+| E                  | `key.char.e`       |
+| F                  | `key.char.f`       |
+| G                  | `key.char.g`       |
+| H                  | `key.char.h`       |
+| I                  | `key.char.i`       |
+| J                  | `key.char.j`       |
+| K                  | `key.char.k`       |
+| L                  | `key.char.l`       |
+| M                  | `key.char.m`       |
+| N                  | `key.char.n`       |
+| O                  | `key.char.o`       |
+| P                  | `key.char.p`       |
+| Q                  | `key.char.q`       |
+| R                  | `key.char.r`       |
+| S                  | `key.char.s`       |
+| T                  | `key.char.t`       |
+| U                  | `key.char.u`       |
+| V                  | `key.char.v`       |
+| W                  | `key.char.w`       |
+| X                  | `key.char.x`       |
+| Y                  | `key.char.y`       |
+| Z                  | `key.char.z`       |
+
+## Alphabets
+
+Alphabetical character keys (A - Z) that can be accessed with KeyCodeX by inputting **`key.char.<alphabet in lowercase>`** 
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| A                  | `key.char.a`       |
+| B                  | `key.char.b`       |
+| C                  | `key.char.c`       |
+| D                  | `key.char.d`       |
+| E                  | `key.char.e`       |
+| F                  | `key.char.f`       |
+| G                  | `key.char.g`       |
+| H                  | `key.char.h`       |
+| I                  | `key.char.i`       |
+| J                  | `key.char.j`       |
+| K                  | `key.char.k`       |
+| L                  | `key.char.l`       |
+| M                  | `key.char.m`       |
+| N                  | `key.char.n`       |
+| O                  | `key.char.o`       |
+| P                  | `key.char.p`       |
+| Q                  | `key.char.q`       |
+| R                  | `key.char.r`       |
+| S                  | `key.char.s`       |
+| T                  | `key.char.t`       |
+| U                  | `key.char.u`       |
+| V                  | `key.char.v`       |
+| W                  | `key.char.w`       |
+| X                  | `key.char.x`       |
+| Y                  | `key.char.y`       |
+| Z                  | `key.char.z`       |
+
+## Digits
+
+Numeric character keys (0 - 9) that can be accessed with KeyCodeX by inputting **`key.char.<spelling on number in lowercase>`** 
+
+| Key Name           | KeyCodeX variable  |
+| ------------------ | ------------------ |
+| 0                  | `key.char.zero`    |
+| 1                  | `key.char.one`     |
+| 2                  | `key.char.two`     |
+| 3                  | `key.char.three`   |
+| 4                  | `key.char.four`    |
+| 5                  | `key.char.five`    |
+| 6                  | `key.char.six`     |
+| 7                  | `key.char.seven`   |
+| 8                  | `key.char.eight`   |
+| 9                  | `key.char.nine`    |
