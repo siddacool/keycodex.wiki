@@ -182,4 +182,4 @@ Numpad keys including **Num Lock**
 
 ## Manual keyCode detection
 
-type `key.detect()` in console to start manual key detection. once started it will log keyCode on key press.
+type `key.detect()` in console to start manual keyCode detection. once started it will log keyCode on key press.
