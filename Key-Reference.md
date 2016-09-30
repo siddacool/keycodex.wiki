@@ -134,14 +134,14 @@ signs and symbols not represented by numeric keys (e.g ~, ", + etc.)
 |  ~                 | `key.grave`                                      |
 | -                  | `key.hyphen` `key.dash` `key.underscore`         |
 | =                  | `key.equal` `key.plus`                           |
-| [                  | `key.bracketopen` `key.bracket.open`             |
-| ]                  | `key.bracketclose` `key.bracket.close`           |
-| \                  | `key.backslash` `key.slash.back`                 |
+| [                  | `key.bracketopen`                                |
+| ]                  | `key.bracketclose`                               |
+| \                  | `key.backslash`                                  |
 | ;                  | `key.semicolon`                                  |
 | '                  | `key.quote`                                      |
 | ,                  | `key.comma`                                      |
-| .                  | `key.period` `key.dot` `key.stop` `key.fullstop` |
-| /                  | `key.forwardslash` `key.slash.forward`           |
+| .                  | `key.period` `key.dot`                           |
+| /                  | `key.forwardslash`                               |
 
 
 ## Arrow keys
@@ -160,20 +160,20 @@ Basic Arrow keys that can be accessed with KeyCodeX by inputting **`key.arrow.<d
 
 Numpad keys including **Num Lock**
 
-| Key Name           | KeyCodeX variable  |
-| ------------------ | ------------------ |
-| Num Lock           | `key.numlock`      |
-| Numpad 0           | `key.numpad.zero`  |
-| Numpad 1           | `key.numpad.one`   |
-| Numpad 2           | `key.numpad.two`   |
-| Numpad 3           | `key.numpad.three` |
-| Numpad 4           | `key.numpad.four`  |
-| Numpad 5           | `key.numpad.five`  |
-| Numpad 6           | `key.numpad.six`   |
-| Numpad 7           | `key.numpad.seven` |
-| Numpad 8           | `key.numpad.eight` |
-| Numpad 9           | `key.numpad.nine`  |
-| Numpad .           | `key.numpad.decimal` `key.numpad.period`  `key.numpad.dot`  `key.numpad.stop`  `key.numpad.fullstop` |
+| Key Name           | KeyCodeX variable                          |
+| ------------------ | ------------------------------------------ |
+| Num Lock           | `key.numlock`                              |
+| Numpad 0           | `key.numpad.zero`                          |
+| Numpad 1           | `key.numpad.one`                           |
+| Numpad 2           | `key.numpad.two`                           |
+| Numpad 3           | `key.numpad.three`                         |
+| Numpad 4           | `key.numpad.four`                          |
+| Numpad 5           | `key.numpad.five`                          |
+| Numpad 6           | `key.numpad.six`                           |
+| Numpad 7           | `key.numpad.seven`                         |
+| Numpad 8           | `key.numpad.eight`                         |
+| Numpad 9           | `key.numpad.nine`                          |
+| Numpad .           | `key.numpad.decimal` `key.numpad.period`   |
 | Numpad +           | `key.numpad.add`  `key.numpad.plus`        |
 | Numpad -           | `key.numpad.subtract` `key.numpad.minus`   |
 | Numpad *           | `key.numpad.multiply` `key.numpad.star`    |
