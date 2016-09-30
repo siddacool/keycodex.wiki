@@ -10,6 +10,7 @@ list of keyboard buttons and their keycodex references. divided into different s
 * [Signs and symbols](#signs-and-symbols)
 * [Arrow Keys](#arrow-keys)
 * [Numpad Keys](#numpad-keys)
+* [Manual keyCode detection](#manual-keycode-detection)
 
 ## Essential keys
 
@@ -178,3 +179,7 @@ Numpad keys including **Num Lock**
 | Numpad -           | `key.numpad.subtract` `key.numpad.minus`   |
 | Numpad *           | `key.numpad.multiply` `key.numpad.star`    |
 | Numpad /           | `key.numpad.divide`                        |
+
+## Manual keyCode detection
+
+type `key.detect()` in console to start manual key detection. once started it will log keyCode on key press.
